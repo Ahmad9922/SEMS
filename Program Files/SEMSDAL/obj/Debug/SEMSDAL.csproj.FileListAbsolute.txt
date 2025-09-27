@@ -1,0 +1,15 @@
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\obj\Debug\SEMSDAL.csproj.AssemblyReference.cache
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\obj\Debug\SEMSDAL.csproj.CoreCompileInputs.cache
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\SEMSDAL.dll
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\SEMSDAL.pdb
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\Dotools.dll
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\Dotools.pdb
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\obj\Debug\SEMSDAL.csproj.Up2Date
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\obj\Debug\SEMSDAL.dll
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\obj\Debug\SEMSDAL.pdb
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.dll
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.DataSet.dll
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.pdb
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.xml
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.DataSet.pdb
+C:\Users\أحمد\source\repos\Student Exam Management System\Program Files\SEMSDAL\bin\Debug\ExcelDataReader.DataSet.xml

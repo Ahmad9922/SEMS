@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucexammanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucexammanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\sems\\frmscheduledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:sems\\frmscheduledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmimportstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:frmimportstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\sems\\ucexammanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucexammanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmimportstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:frmimportstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\sems\\frmscheduledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:sems\\frmscheduledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD0530C-2299-46F7-A768-7F90F9CEFECD}|..\\SEMSBL\\SEMSBL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsbl\\clsexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD0530C-2299-46F7-A768-7F90F9CEFECD}|..\\SEMSBL\\SEMSBL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsbl\\clsexamschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD0530C-2299-46F7-A768-7F90F9CEFECD}|..\\SEMSBL\\SEMSBL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsbl\\clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F51A4FA-4A95-4680-B65F-10E25F58027F}|..\\SEMSDAL\\SEMSDAL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsdal\\clsstudentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD0530C-2299-46F7-A768-7F90F9CEFECD}|..\\SEMSBL\\SEMSBL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsbl\\clssubjectclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD0530C-2299-46F7-A768-7F90F9CEFECD}|..\\SEMSBL\\SEMSBL.csproj|c:\\users\\\u0623\u062D\u0645\u062F\\source\\repos\\student exam management system\\program files\\semsbl\\clssubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{630BFEE2-C7FE-4D00-A166-601ED8445B3A}|SEMS.csproj|solutionrelative:ucsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucExamManagement.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucExamManagement.cs",
+              "RelativeDocumentMoniker": "ucExamManagement.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucExamManagement.cs",
+              "RelativeToolTip": "ucExamManagement.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:29:40.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmScheduleDetails.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\SEMS\\frmScheduleDetails.cs",
+              "RelativeDocumentMoniker": "SEMS\\frmScheduleDetails.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\SEMS\\frmScheduleDetails.cs",
+              "RelativeToolTip": "SEMS\\frmScheduleDetails.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:20:56.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmScheduleDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\SEMS\\frmScheduleDetails.cs",
+              "RelativeDocumentMoniker": "SEMS\\frmScheduleDetails.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\SEMS\\frmScheduleDetails.cs [Design]",
+              "RelativeToolTip": "SEMS\\frmScheduleDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T19:21:35.839Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucExamManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucExamManagement.cs",
+              "RelativeDocumentMoniker": "ucExamManagement.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucExamManagement.cs [Design]",
+              "RelativeToolTip": "ucExamManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T16:09:34.104Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmImportStudents.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmImportStudents.cs",
+              "RelativeDocumentMoniker": "frmImportStudents.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmImportStudents.cs [Design]",
+              "RelativeToolTip": "frmImportStudents.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:55:29.518Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmImportStudents.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmImportStudents.cs",
+              "RelativeDocumentMoniker": "frmImportStudents.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\frmImportStudents.cs",
+              "RelativeToolTip": "frmImportStudents.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwBQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:55:38.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsExam.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsExam.cs",
+              "RelativeDocumentMoniker": "..\\SEMSBL\\clsExam.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsExam.cs",
+              "RelativeToolTip": "..\\SEMSBL\\clsExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:25:19.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsExamSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsExamSchedule.cs",
+              "RelativeDocumentMoniker": "..\\SEMSBL\\clsExamSchedule.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsExamSchedule.cs",
+              "RelativeToolTip": "..\\SEMSBL\\clsExamSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:17:18.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsStudentDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSDAL\\clsStudentDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\SEMSDAL\\clsStudentDataAccess.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSDAL\\clsStudentDataAccess.cs",
+              "RelativeToolTip": "..\\SEMSDAL\\clsStudentDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T14:25:12.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsStudent.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsStudent.cs",
+              "RelativeDocumentMoniker": "..\\SEMSBL\\clsStudent.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsStudent.cs",
+              "RelativeToolTip": "..\\SEMSBL\\clsStudent.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAWwOgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T14:20:28.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ucStudents.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucStudents.cs",
+              "RelativeDocumentMoniker": "ucStudents.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucStudents.cs",
+              "RelativeToolTip": "ucStudents.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAASwLgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T05:44:14.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ucStudents.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucStudents.cs",
+              "RelativeDocumentMoniker": "ucStudents.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucStudents.cs [Design]",
+              "RelativeToolTip": "ucStudents.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T05:44:07.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsSubjectClass.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsSubjectClass.cs",
+              "RelativeDocumentMoniker": "..\\SEMSBL\\clsSubjectClass.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsSubjectClass.cs",
+              "RelativeToolTip": "..\\SEMSBL\\clsSubjectClass.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAHQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:25:04.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "clsSubject.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsSubject.cs",
+              "RelativeDocumentMoniker": "..\\SEMSBL\\clsSubject.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMSBL\\clsSubject.cs",
+              "RelativeToolTip": "..\\SEMSBL\\clsSubject.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAIsAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:17:52.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ucSubjects.cs",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucSubjects.cs",
+              "RelativeDocumentMoniker": "ucSubjects.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucSubjects.cs",
+              "RelativeToolTip": "ucSubjects.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAADwv7gAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:50:16.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ucSubjects.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucSubjects.cs",
+              "RelativeDocumentMoniker": "ucSubjects.cs",
+              "ToolTip": "C:\\Users\\\u0623\u062D\u0645\u062F\\source\\repos\\Student Exam Management System\\Program Files\\SEMS\\ucSubjects.cs [Design]",
+              "RelativeToolTip": "ucSubjects.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:22:20.48Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
